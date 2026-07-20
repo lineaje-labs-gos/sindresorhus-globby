@@ -78,7 +78,7 @@
     "ava": "^2.1.0",
     "get-stream": "^5.1.0",
     "glob-stream": "^6.1.0",
-    "globby": "sindresorhus/globby#master",
+    "globby": "^10.0.2",
     "matcha": "^0.7.0",
     "rimraf": "^2.6.3",
     "tsd": "^0.7.3",
@@ -88,5 +88,13 @@
     "ignores": [
       "fixtures"
     ]
+  },
+  "overrides": {
+    "picomatch": ">=2.3.2",
+    "minimatch": ">=3.1.5"
+  },
+  "resolutions": {
+    "picomatch": ">=2.3.2",
+    "minimatch": ">=3.1.5"
   }
 }
